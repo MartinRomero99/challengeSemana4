@@ -1,0 +1,19 @@
+2025-12-11 10:53:43.548606 - Documento cargado: 6b5f52fd-0dba-4682-a1c3-3ad64d6f8428 - Mitología griega
+2025-12-11 11:05:32.396532 - Search ejecutado: query='traeme todos los nombres de documentos que haya hasta el momento', results=0
+2025-12-11 15:38:02.316523 - Documento cargado: d72f53ca-6d89-4223-ba55-50fd6472d04c - Mitos de Pitágoras
+2025-12-11 19:19:22.339887 - Documento cargado: c3c10749-a2f4-4b73-941f-479bec15509c - La vaca lola
+2025-12-11 19:20:09.918992 - ERROR generando embeddings: headers: {'access-control-expose-headers': 'X-Debug-Trace-ID', 'cache-control': 'no-cache, no-store,
+2025-12-11 19:54:44.839233 - Documento cargado: 060c870e-daf4-4ade-9c84-298c6ac93191 - La Vaca Lola
+2025-12-11 19:55:12.442339 - Embeddings generados: documento=060c870e-daf4-4ade-9c84-298c6ac93191, chunks=2
+2025-12-11 19:56:45.833710 - Search ejecutado: query='La vaca lola', results=2
+2025-12-11 19:57:42.994306 - Ask ejecutado: question='Cómo se llama la vaca? Aclara donde vive?', grounded=True
+2025-12-12 09:54:08.861124 - Ask ejecutado: question='Tenes algún documento disponible para que me cuentes de lo que se trata?', similitud baja=0.3586
+2025-12-12 09:54:55.839460 - Documento cargado: 4f5112ad-5e9d-4481-9003-585702c32377 - Python Programming
+2025-12-12 09:55:17.174409 - Embeddings generados: documento=4f5112ad-5e9d-4481-9003-585702c32377, chunks=1
+2025-12-12 09:59:21.622192 - Ask ejecutado: question='Tenes algo que me cuentes a cerca de python?', grounded=True
+2025-12-12 10:02:54.875297 - Ask ejecutado: question='Quién creó python?', grounded=True
+2025-12-12 10:03:12.935781 - Ask ejecutado: question='En qué año se creó python?', grounded=True
+2025-12-12 10:53:43.577786 - Ask ejecutado: question='Tenes algo a cerca de bonaparte?', similitud baja=0.408
+2025-12-12 10:54:07.347283 - Ask ejecutado: question='Tenes algo a cerca de alguna vaca??', grounded=True
+2025-12-12 10:54:26.631055 - Ask ejecutado: question='Tenes algo a cerca de python o java??', grounded=False
+2025-12-12 10:54:42.347741 - Ask ejecutado: question='Tenes algo a cerca de java??', similitud baja=0.4552
